@@ -1,0 +1,14 @@
+# Nexo Imágenes - Dependencias
+
+# Requerido (procesamiento de imágenes)
+Pillow>=10.0.0
+
+# Opcional: soporte para HEIC/HEIF (iPhone, etc.)
+# Instala con: pip install pillow-heif
+pillow-heif>=0.13.0
+
+# Drag & drop nativo desde el explorador de archivos
+tkinterdnd2>=0.3.0
+
+# Para generar el .exe, usa crear_exe.bat
+# El script instala PyInstaller automáticamente.
